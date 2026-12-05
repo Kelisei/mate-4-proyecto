@@ -9,6 +9,7 @@
 - `tp_mate4.ipynb` — notebook del TP
 - `winequality-red.csv` — dataset
 - `material/Matemática 4 - Trabajo Práctico.docx` — enunciado/informe del TP
+- `material/examenes/` — parciales teóricos y fotos
 
 ## Correlativas
 

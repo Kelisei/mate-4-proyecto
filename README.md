@@ -16,6 +16,7 @@ Trabajo práctico de **Matemática 4** (UNLP Informática): análisis de datos s
 ## Material extra
 
 - `material/Matemática 4 - Trabajo Práctico.docx` — enunciado/informe del TP.
+- `material/examenes/` — parciales teóricos y fotos de exámenes (Discord #matematica-4).
 
 ---
 
