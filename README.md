@@ -13,6 +13,10 @@ Trabajo práctico de **Matemática 4** (UNLP Informática): análisis de datos s
 - `winequality-red.csv` — dataset utilizado.
 - `LICENSE` — licencia del repo.
 
+## Material extra
+
+- `material/Matemática 4 - Trabajo Práctico.docx` — enunciado/informe del TP.
+
 ---
 
 Parte del [índice de la facultad](https://github.com/Kelisei/facultad).
