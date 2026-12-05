@@ -13,7 +13,7 @@
 
 ## Correlativas
 
-- `SI308` — Matemática 3 — [3er · Mate 3](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre1/Mate3)
+- `SI308` — Matemática 3 — [3er · Mate 3](https://github.com/Kelisei/3er-anio-unlp/blob/main/Semestre1/Mate3/INDICE.md)
 
 ## Es correlativa de
 
