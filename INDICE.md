@@ -11,6 +11,15 @@
 - `material/Matemática 4 - Trabajo Práctico.docx` — enunciado/informe del TP
 - `material/examenes/` — parciales teóricos y fotos
 
+## Parciales
+
+- [Carpeta de exámenes](material/examenes/)
+- [Parcial teórico 1](material/examenes/parcial_teorico_1.png)
+- [Parcial teórico 2](material/examenes/parcial_teorico_2.png)
+- [Parcial teórico 3](material/examenes/parcial_teorico_3.png)
+- [Foto parcial 1](material/examenes/parcial_foto_1.jpg)
+- [Foto parcial 2](material/examenes/parcial_foto_2.jpg)
+
 ## Correlativas
 
 - `SI308` — Matemática 3 — [3er · Mate 3](https://github.com/Kelisei/3er-anio-unlp/blob/main/Semestre1/Mate3/INDICE.md)
