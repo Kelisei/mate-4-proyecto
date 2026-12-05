@@ -4,12 +4,11 @@
 
 [← Índice central](https://github.com/Kelisei/facultad#plan-2021) · [README del repo](README.md)
 
-## Contenido del repo
+## Trabajo práctico
 
-- `tp_mate4.ipynb` — notebook del TP
-- `winequality-red.csv` — dataset
-- `material/Matemática 4 - Trabajo Práctico.docx` — enunciado/informe del TP
-- `material/examenes/` — parciales teóricos y fotos
+- [Notebook del TP](tp_mate4.ipynb)
+- [Dataset winequality-red](winequality-red.csv)
+- [Enunciado / informe del TP](material/Matem%C3%A1tica%204%20-%20Trabajo%20Pr%C3%A1ctico.docx)
 
 ## Parciales
 
