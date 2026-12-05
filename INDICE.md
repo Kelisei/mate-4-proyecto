@@ -1,0 +1,18 @@
+# Índice — Matemática 4 (`SI409`)
+
+**Plan 2021 · Licenciatura en Sistemas** · 4.º año · 8.º semestre
+
+[← Índice central](https://github.com/Kelisei/facultad#plan-2021) · [README del repo](README.md)
+
+## Contenido del repo
+
+- `tp_mate4.ipynb` — notebook del TP
+- `winequality-red.csv` — dataset
+
+## Correlativas
+
+- `SI308` — Matemática 3 — [3er · Mate 3](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre1/Mate3)
+
+## Es correlativa de
+
+No es correlativa directa de otra materia en este índice.
